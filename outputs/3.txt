@@ -1,0 +1,1 @@
+ This is test of synthesis in ANLIS for Finitunet's Let's Ukrainian model. 
